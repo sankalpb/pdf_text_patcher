@@ -1,0 +1,19 @@
+[project]
+name = "pdf-text-patcher"
+version = "0.1.0"
+description = "Extract, modify, and regenerate simple PDFs while preserving layout."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+pdf = [
+  "pikepdf>=10",
+  "PyMuPDF>=1.26",
+  "pdfplumber>=0.11",
+]
+
+[project.scripts]
+pdf-text-patcher = "pdf_text_patcher.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
